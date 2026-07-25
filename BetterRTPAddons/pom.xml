@@ -32,7 +32,7 @@
                     <dependencyReducedPomLocation>${project.build.directory}/dependency-reduced-pom.xml</dependencyReducedPomLocation>
                     <relocations>
                         <relocation>
-                            <pattern>io.papermc.lib</pattern>
+                            <pattern>io.github.rvskele.paperlib</pattern>
                             <shadedPattern>me.SuperRonanCraft.BetterRTPAddons.paperlib</shadedPattern>
                         </relocation>
                     </relocations>
@@ -100,9 +100,9 @@
         </dependency>
         <!-- Paper Library for Async Chunk/Teleport -->
         <dependency>
-            <groupId>io.papermc</groupId>
-            <artifactId>paperlib</artifactId>
-            <version>1.0.5</version>
+            <groupId>io.github.rvskele</groupId>
+            <artifactId>PaperLib</artifactId>
+            <version>2.1.0</version>
             <scope>compile</scope>
         </dependency>
         <!-- BetterRTP -->
