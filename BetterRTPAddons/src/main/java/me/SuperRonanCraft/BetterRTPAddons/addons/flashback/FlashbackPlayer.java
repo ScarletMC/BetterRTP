@@ -1,6 +1,6 @@
 package me.SuperRonanCraft.BetterRTPAddons.addons.flashback;
 
-import io.papermc.lib.PaperLib;
+import io.github.rvskele.paperlib.PaperLib;
 import me.SuperRonanCraft.BetterRTPAddons.Main;
 import org.bukkit.Bukkit;
 import org.bukkit.Location;

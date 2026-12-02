@@ -6,7 +6,7 @@ import me.SuperRonanCraft.BetterRTP.BetterRTP;
 import org.bukkit.entity.Entity;
 import org.bukkit.Location;
 import org.bukkit.Chunk;
-import io.papermc.lib.PaperLib;
+import io.github.rvskele.paperlib.PaperLib;
 import java.util.concurrent.CompletableFuture;
 import java.util.function.Consumer;
 import java.util.function.Supplier;

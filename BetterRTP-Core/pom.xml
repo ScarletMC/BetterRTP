@@ -72,7 +72,7 @@
                         <relocation><pattern>com.ronanplugins.bettersync</pattern><shadedPattern>me.SuperRonanCraft.BetterRTP.lib.bettersync</shadedPattern></relocation>
 
                         <relocation>
-                            <pattern>io.papermc.lib</pattern>
+                            <pattern>io.github.rvskele.paperlib</pattern>
                             <shadedPattern>me.SuperRonanCraft.BetterRTP.lib.paperlib</shadedPattern>
                         </relocation>
                         <relocation>
@@ -244,9 +244,9 @@
         </dependency>
         <!-- Paper Library for Async Chunk/Teleport -->
         <dependency>
-            <groupId>io.papermc</groupId>
-            <artifactId>paperlib</artifactId>
-            <version>1.0.8</version>
+            <groupId>io.github.rvskele</groupId>
+            <artifactId>PaperLib</artifactId>
+            <version>2.1.0</version>
             <scope>compile</scope>
         </dependency>
         <!-- WorldGuard (https://dev.bukkit.org/projects/worldguard) -->
